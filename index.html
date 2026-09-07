@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <!-- SEO -->
+  <title>Harsh Yadav | Full Stack Web Developer</title>
+  <meta name="description" content="Harsh Yadav — Full Stack Web Developer specializing in Java, Spring Boot, React, JavaScript and SQL. Building scalable, modern and user-focused web applications." />
+  <meta name="keywords" content="Harsh Yadav, Full Stack Developer, Java, Spring Boot, React, JavaScript, SQL, HRM, Web Developer" />
+  <meta name="author" content="Harsh Yadav" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Harsh Yadav | Full Stack Web Developer" />
+  <meta property="og:description" content="Full Stack Web Developer specializing in Java, Spring Boot, React and JavaScript." />
+  <meta property="og:url" content="https://harshyadav.dev" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Harsh Yadav | Full Stack Web Developer" />
+  <meta name="twitter:description" content="Full Stack Web Developer — Java, Spring Boot, React, JavaScript." />
+
+  <!-- Theme -->
+  <meta name="theme-color" content="#050505" />
+
+  <!-- Favicon inline SVG -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='12' fill='%23050505'/><text y='.9em' font-size='60' x='50%25' text-anchor='middle' dominant-baseline='hanging' fill='%2300ff88' font-family='monospace' font-weight='bold'>H</text></svg>" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============================================================ -->
+  <!-- LOADING SCREEN                                               -->
+  <!-- ============================================================ -->
+  <div id="loader" aria-hidden="true" role="progressbar" aria-label="Loading portfolio">
+    <div class="loader-bg"></div>
+    <div class="loader-content">
+      <div class="loader-logo">
+        <span class="loader-initials">HY</span>
+      </div>
+      <div class="loader-name">HARSH YADAV</div>
+      <div class="loader-role">FULL STACK DEVELOPER</div>
+      <div class="loader-bar-wrap">
+        <div class="loader-bar"><div class="loader-bar-fill" id="loaderBarFill"></div></div>
+        <div class="loader-percent"><span id="loaderPercent">0</span>%</div>
+      </div>
+      <div class="loader-status" id="loaderStatus">INITIALIZING...</div>
+    </div>
+    <div class="loader-grid" aria-hidden="true"></div>
+  </div>
+
+  <!-- ============================================================ -->
+  <!-- CUSTOM CURSOR                                                -->
+  <!-- ============================================================ -->
+  <div id="cursor-dot" aria-hidden="true"></div>
+  <div id="cursor-ring" aria-hidden="true"></div>
+
+  <!-- ============================================================ -->
+  <!-- BACKGROUND EFFECTS                                           -->
+  <!-- ============================================================ -->
+  <div class="bg-effects" aria-hidden="true">
+    <div class="bg-grid"></div>
+    <div class="bg-gradient-radial"></div>
+    <canvas id="particleCanvas"></canvas>
+    <div class="bg-noise"></div>
+  </div>
+
+  <!-- ============================================================ -->
+  <!-- NAVIGATION                                                   -->
+  <!-- ============================================================ -->
+  <header id="site-header" role="banner">
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#hero" class="nav-logo" aria-label="Harsh Yadav — Home">
+        <span class="nav-logo-text">HY<span class="accent">.</span></span>
+      </a>
+
+      <ul class="nav-links" role="list">
+        <li><a href="#about" class="nav-link">ABOUT</a></li>
+        <li><a href="#skills" class="nav-link">SKILLS</a></li>
+        <li><a href="#experience" class="nav-link">EXPERIENCE</a></li>
+        <li><a href="#projects" class="nav-link">PROJECTS</a></li>
+        <li><a href="#contact" class="nav-link">CONTACT</a></li>
+      </ul>
+
+      <a href="#contact" class="btn-talk magnetic" aria-label="Get in touch">LET'S TALK <span aria-hidden="true">↗</span></a>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle mobile menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span class="ham-line"></span>
+        <span class="ham-line"></span>
+        <span class="ham-line"></span>
+      </button>
+    </nav>
+
+    <div class="mobile-menu" id="mobileMenu" role="navigation" aria-label="Mobile navigation" aria-hidden="true">
+      <ul role="list">
+        <li><a href="#about" class="mob-link">ABOUT</a></li>
+        <li><a href="#skills" class="mob-link">SKILLS</a></li>
+        <li><a href="#experience" class="mob-link">EXPERIENCE</a></li>
+        <li><a href="#projects" class="mob-link">PROJECTS</a></li>
+        <li><a href="#contact" class="mob-link">CONTACT</a></li>
+        <li><a href="#contact" class="mob-link mob-cta">LET'S TALK ↗</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- ============================================================ -->
+  <!-- MAIN CONTENT                                                 -->
+  <!-- ============================================================ -->
+  <main id="main-content">
+
+    <!-- HERO ---------------------------------------------------- -->
+    <section id="hero" class="hero" aria-label="Hero introduction">
+      <div class="hero-content">
+        <div class="hero-tag reveal-up">
+          <span class="tag-dot" aria-hidden="true"></span>
+          AVAILABLE FOR OPPORTUNITIES
+        </div>
+
+        <h1 class="hero-title reveal-up delay-1">
+          <span class="hero-title-line">I BUILD</span>
+          <span class="hero-title-line hero-title-accent">DIGITAL<br>EXPERIENCES<span class="accent">.</span></span>
+        </h1>
+
+        <p class="hero-desc reveal-up delay-2">
+          Full Stack Web Developer with 1+ year of professional experience building scalable web applications using Java, Spring Boot, React, JavaScript and SQL.
+        </p>
+
+        <div class="hero-actions reveal-up delay-3">
+          <a href="#projects" class="btn-primary magnetic">VIEW MY WORK <span aria-hidden="true">→</span></a>
+          <a href="assets/Harsh-Yadav-Resume.pdf" class="btn-outline magnetic" download aria-label="Download Resume PDF">DOWNLOAD RESUME <span aria-hidden="true">↓</span></a>
+        </div>
+
+        <div class="hero-socials reveal-up delay-4" aria-label="Social links">
+          <a href="#" class="social-link" id="heroGithub" aria-label="GitHub profile" target="_blank" rel="noopener noreferrer">GH</a>
+          <span class="social-divider" aria-hidden="true">/</span>
+          <a href="#" class="social-link" id="heroLinkedin" aria-label="LinkedIn profile" target="_blank" rel="noopener noreferrer">LI</a>
+          <span class="social-divider" aria-hidden="true">/</span>
+          <a href="#" class="social-link" id="heroEmail" aria-label="Send email">EM</a>
+        </div>
+      </div>
+
+      <!-- Hero Visual -->
+      <div class="hero-visual reveal-right delay-2" aria-hidden="true">
+        <div class="code-window">
+          <div class="window-bar">
+            <span class="win-dot red"></span>
+            <span class="win-dot yellow"></span>
+            <span class="win-dot green"></span>
+            <span class="win-title">harsh_yadav.java</span>
+          </div>
+          <div class="window-body">
+            <div class="code-line"><span class="kw">public class</span> <span class="cls">HarshYadav</span> {</div>
+            <div class="code-line indent"><span class="kw">private</span> String role = <span class="str">"Full Stack Dev"</span>;</div>
+            <div class="code-line indent"><span class="kw">private</span> String[] stack = {</div>
+            <div class="code-line indent2"><span class="str">"Java"</span>, <span class="str">"Spring Boot"</span>,</div>
+            <div class="code-line indent2"><span class="str">"React"</span>, <span class="str">"JavaScript"</span>,</div>
+            <div class="code-line indent2"><span class="str">"MySQL"</span>, <span class="str">"REST APIs"</span></div>
+            <div class="code-line indent">};</div>
+            <div class="code-line indent"><span class="kw">public</span> String build() {</div>
+            <div class="code-line indent2"><span class="kw">return</span> <span class="str">"scalable apps"</span>;</div>
+            <div class="code-line indent">}</div>
+            <div class="code-line">}</div>
+            <div class="code-cursor" aria-hidden="true"></div>
+          </div>
+        </div>
+
+        <div class="floating-tags" aria-hidden="true">
+          <span class="ftag ftag-1">01</span>
+          <span class="ftag ftag-2">10</span>
+          <span class="ftag ftag-3">&lt;/&gt;</span>
+          <span class="ftag ftag-4">01</span>
+          <span class="ftag ftag-5">10</span>
+          <span class="ftag ftag-6">{ }</span>
+        </div>
+
+        <div class="orbit-ring ring-1" aria-hidden="true"></div>
+        <div class="orbit-ring ring-2" aria-hidden="true"></div>
+        <div class="orbit-dot" aria-hidden="true"></div>
+      </div>
+
+      <div class="hero-scroll-hint" aria-hidden="true">
+        <span>SCROLL</span>
+        <div class="scroll-line"><div class="scroll-line-inner"></div></div>
+      </div>
+    </section>
+
+    <!-- ABOUT --------------------------------------------------- -->
+    <section id="about" class="section about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-label reveal-up">01 / ABOUT</div>
+
+        <div class="about-grid">
+          <div class="about-left">
+            <h2 id="about-heading" class="section-title reveal-up">
+              Turning ideas into<br>functional digital<br>products<span class="accent">.</span>
+            </h2>
+          </div>
+          <div class="about-right">
+            <p class="about-text reveal-up delay-1">
+              I'm Harsh Yadav, a Full Stack Web Developer focused on building reliable, scalable and intuitive web applications.
+            </p>
+            <p class="about-text reveal-up delay-2">
+              I have 1+ year of professional development experience at <span class="accent">Eleva8cxm</span>, where I worked on an HRM platform and gained hands-on experience across frontend development, backend API integration, databases and application debugging.
+            </p>
+            <p class="about-text reveal-up delay-3">
+              My development approach combines clean architecture, practical problem solving and attention to user experience.
+            </p>
+          </div>
+        </div>
+
+        <div class="stats-grid reveal-up delay-2">
+          <div class="stat-item">
+            <div class="stat-number"><span class="counter" data-target="1">0</span>+</div>
+            <div class="stat-label">YEAR EXPERIENCE</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number"><span class="counter" data-target="5">0</span>+</div>
+            <div class="stat-label">TECHNOLOGIES</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number"><span class="counter" data-target="1">0</span></div>
+            <div class="stat-label">HRM PLATFORM</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">&#x221E;</div>
+            <div class="stat-label">CURIOSITY</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -------------------------------------------------- -->
+    <section id="skills" class="section skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-label reveal-up">02 / TECHNOLOGY</div>
+        <h2 id="skills-heading" class="section-title reveal-up">My Technical Stack<span class="accent">.</span></h2>
+
+        <div class="skills-grid">
+          <div class="skill-category reveal-up delay-1">
+            <div class="skill-cat-label">FRONTEND</div>
+            <div class="skill-tags">
+              <span class="skill-tag">HTML5</span>
+              <span class="skill-tag">CSS3</span>
+              <span class="skill-tag">JavaScript</span>
+              <span class="skill-tag">TypeScript</span>
+              <span class="skill-tag">React.js</span>
+              <span class="skill-tag">Redux</span>
+              <span class="skill-tag">Responsive Design</span>
+              <span class="skill-tag">REST API Integration</span>
+            </div>
+          </div>
+
+          <div class="skill-category reveal-up delay-2">
+            <div class="skill-cat-label">BACKEND</div>
+            <div class="skill-tags">
+              <span class="skill-tag">Java</span>
+              <span class="skill-tag">Spring Boot</span>
+              <span class="skill-tag">Spring MVC</span>
+              <span class="skill-tag">REST APIs</span>
+              <span class="skill-tag">JPA</span>
+              <span class="skill-tag">Hibernate</span>
+              <span class="skill-tag">Node.js</span>
+            </div>
+          </div>
+
+          <div class="skill-category reveal-up delay-3">
+            <div class="skill-cat-label">DATABASE</div>
+            <div class="skill-tags">
+              <span class="skill-tag">MySQL</span>
+              <span class="skill-tag">SQL</span>
+              <span class="skill-tag">Database Design</span>
+              <span class="skill-tag">Joins</span>
+              <span class="skill-tag">CRUD</span>
+            </div>
+          </div>
+
+          <div class="skill-category reveal-up delay-4">
+            <div class="skill-cat-label">TOOLS</div>
+            <div class="skill-tags">
+              <span class="skill-tag">Git</span>
+              <span class="skill-tag">GitHub</span>
+              <span class="skill-tag">Postman</span>
+              <span class="skill-tag">VS Code</span>
+              <span class="skill-tag">IntelliJ IDEA</span>
+              <span class="skill-tag">Maven</span>
+              <span class="skill-tag">npm</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE ---------------------------------------------- -->
+    <section id="experience" class="section experience" aria-labelledby="exp-heading">
+      <div class="container">
+        <div class="section-label reveal-up">03 / EXPERIENCE</div>
+        <h2 id="exp-heading" class="section-title reveal-up">Where I've Worked<span class="accent">.</span></h2>
+
+        <div class="timeline">
+          <div class="timeline-line" aria-hidden="true"></div>
+
+          <article class="timeline-item reveal-up delay-1">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <div class="exp-header">
+                <div class="exp-company">Eleva8cxm</div>
+                <div class="exp-duration">1+ Year</div>
+              </div>
+              <div class="exp-role">Software Developer</div>
+              <div class="exp-project">
+                <span class="exp-project-label">PROJECT</span>
+                HRM — Human Resource Management System
+              </div>
+              <ul class="exp-list" aria-label="Job responsibilities">
+                <li>Developed and maintained HRM web application features.</li>
+                <li>Built responsive interfaces using React.js, JavaScript, TypeScript, HTML and CSS.</li>
+                <li>Integrated frontend applications with REST APIs.</li>
+                <li>Worked with Java/Spring Boot backend services.</li>
+                <li>Performed CRUD operations and database interactions using SQL.</li>
+                <li>Debugged frontend, API and database-related issues.</li>
+                <li>Used Git/GitHub for version control and collaborative development.</li>
+                <li>Worked with team members to understand requirements, implement features and resolve bugs.</li>
+                <li>Participated in application testing and deployment activities.</li>
+              </ul>
+              <div class="exp-tech-tags">
+                <span>React.js</span>
+                <span>TypeScript</span>
+                <span>Java</span>
+                <span>Spring Boot</span>
+                <span>MySQL</span>
+                <span>REST APIs</span>
+                <span>Git</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED PROJECT ---------------------------------------- -->
+    <section id="projects" class="section featured-project" aria-labelledby="feat-proj-heading">
+      <div class="container">
+        <div class="section-label reveal-up">04 / FEATURED PROJECT</div>
+        <h2 id="feat-proj-heading" class="section-title reveal-up">Human Resource<br>Management System<span class="accent">.</span></h2>
+
+        <div class="feat-proj-card reveal-up delay-1">
+          <div class="feat-proj-info">
+            <div class="feat-proj-number" aria-hidden="true">01</div>
+            <h3 class="feat-proj-name">HRM</h3>
+            <p class="feat-proj-desc">
+              A web-based Human Resource Management platform designed to centralize employee information and streamline HR workflows across the organization.
+            </p>
+            <div class="feat-proj-tech" aria-label="Technologies used">
+              <span>JAVA</span>
+              <span>SPRING BOOT</span>
+              <span>REACT</span>
+              <span>TYPESCRIPT</span>
+              <span>MYSQL</span>
+              <span>REST API</span>
+              <span>GIT</span>
+            </div>
+            <div class="feat-proj-actions">
+              <a href="#" class="btn-primary magnetic" id="featProjLink">VIEW PROJECT <span aria-hidden="true">→</span></a>
+              <a href="#" class="btn-outline magnetic" id="featCaseLink">CASE STUDY <span aria-hidden="true">→</span></a>
+            </div>
+          </div>
+
+          <!-- Fake Dashboard Preview -->
+          <div class="feat-proj-preview" role="img" aria-label="HRM application dashboard preview">
+            <div class="dash">
+              <div class="dash-sidebar">
+                <div class="dash-logo">HRM<span class="accent">.</span></div>
+                <div class="dash-nav">
+                  <div class="dash-nav-item active">Dashboard</div>
+                  <div class="dash-nav-item">Employees</div>
+                  <div class="dash-nav-item">Attendance</div>
+                  <div class="dash-nav-item">Leave</div>
+                  <div class="dash-nav-item">Payroll</div>
+                  <div class="dash-nav-item">Reports</div>
+                </div>
+                <div class="dash-user">
+                  <div class="dash-avatar">HY</div>
+                  <div>
+                    <div class="dash-user-name">Harsh Y.</div>
+                    <div class="dash-user-role">Admin</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="dash-main">
+                <div class="dash-header">
+                  <div class="dash-title">Dashboard</div>
+                  <div class="dash-date">Mon, Sep 7 2026</div>
+                </div>
+
+                <div class="dash-cards">
+                  <div class="dash-card">
+                    <div class="dc-label">Total Employees</div>
+                    <div class="dc-value">248</div>
+                    <div class="dc-trend up">+4 this month</div>
+                  </div>
+                  <div class="dash-card">
+                    <div class="dc-label">Present Today</div>
+                    <div class="dc-value">221</div>
+                    <div class="dc-trend up">89% rate</div>
+                  </div>
+                  <div class="dash-card">
+                    <div class="dc-label">On Leave</div>
+                    <div class="dc-value">14</div>
+                    <div class="dc-trend neutral">Approved</div>
+                  </div>
+                  <div class="dash-card">
+                    <div class="dc-label">Pending Requests</div>
+                    <div class="dc-value accent-val">8</div>
+                    <div class="dc-trend warn">Needs review</div>
+                  </div>
+                </div>
+
+                <div class="dash-bottom">
+                  <div class="dash-table-wrap">
+                    <div class="dash-table-title">Recent Employees</div>
+                    <table class="dash-table">
+                      <thead>
+                        <tr><th>Name</th><th>Dept</th><th>Status</th></tr>
+                      </thead>
+                      <tbody>
+                        <tr><td>Arun Sharma</td><td>Engineering</td><td><span class="status-badge active">Active</span></td></tr>
+                        <tr><td>Priya Singh</td><td>HR</td><td><span class="status-badge active">Active</span></td></tr>
+                        <tr><td>Rahul Gupta</td><td>Design</td><td><span class="status-badge leave">On Leave</span></td></tr>
+                        <tr><td>Neha Verma</td><td>Sales</td><td><span class="status-badge active">Active</span></td></tr>
+                      </tbody>
+                    </table>
+                  </div>
+
+                  <div class="dash-chart-wrap">
+                    <div class="dash-table-title">Attendance This Week</div>
+                    <div class="dash-chart" aria-label="Weekly attendance bar chart">
+                      <div class="bar-group">
+                        <div class="bar" style="--h:85%" title="Monday 85%"><span>M</span></div>
+                        <div class="bar" style="--h:92%" title="Tuesday 92%"><span>T</span></div>
+                        <div class="bar" style="--h:78%" title="Wednesday 78%"><span>W</span></div>
+                        <div class="bar" style="--h:95%" title="Thursday 95%"><span>T</span></div>
+                        <div class="bar active" style="--h:89%" title="Friday 89%"><span>F</span></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OTHER PROJECTS ------------------------------------------ -->
+    <section class="section other-projects" aria-labelledby="other-proj-heading">
+      <div class="container">
+        <h2 id="other-proj-heading" class="section-title reveal-up">Other Projects<span class="accent">.</span></h2>
+
+        <div class="proj-grid">
+
+          <article class="proj-card reveal-up delay-1" tabindex="0" aria-label="Employee Management API project">
+            <div class="proj-card-inner">
+              <div class="proj-num" aria-hidden="true">01</div>
+              <div class="proj-preview" aria-hidden="true">
+                <div class="proj-visual pv-api">
+                  <div class="api-endpoint">GET /api/employees</div>
+                  <div class="api-response">{ "status": 200, "data": [...] }</div>
+                  <div class="api-endpoint">POST /api/employees</div>
+                  <div class="api-response">{ "id": 42, "created": true }</div>
+                  <div class="api-endpoint">PUT /api/employees/:id</div>
+                  <div class="api-endpoint del">DELETE /api/employees/:id</div>
+                </div>
+              </div>
+              <div class="proj-info">
+                <h3 class="proj-name">EMPLOYEE MANAGEMENT API</h3>
+                <p class="proj-desc">RESTful employee management backend implementing CRUD, validation, exception handling and database integration.</p>
+                <div class="proj-tech">
+                  <span>Java</span><span>Spring Boot</span><span>MySQL</span><span>REST API</span><span>JPA</span>
+                </div>
+              </div>
+              <div class="proj-arrow" aria-hidden="true">&#x2197;</div>
+            </div>
+          </article>
+
+          <article class="proj-card reveal-up delay-2" tabindex="0" aria-label="Developer Portfolio project">
+            <div class="proj-card-inner">
+              <div class="proj-num" aria-hidden="true">02</div>
+              <div class="proj-preview" aria-hidden="true">
+                <div class="proj-visual pv-portfolio">
+                  <div class="pv-header">HY.</div>
+                  <div class="pv-title">FULL STACK<br>DEVELOPER</div>
+                  <div class="pv-tags">
+                    <span>HTML</span><span>CSS</span><span>JS</span>
+                  </div>
+                </div>
+              </div>
+              <div class="proj-info">
+                <h3 class="proj-name">DEVELOPER PORTFOLIO</h3>
+                <p class="proj-desc">A responsive interactive developer portfolio with custom animations and modern UI design system.</p>
+                <div class="proj-tech">
+                  <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                </div>
+              </div>
+              <div class="proj-arrow" aria-hidden="true">&#x2197;</div>
+            </div>
+          </article>
+
+          <article class="proj-card reveal-up delay-3" tabindex="0" aria-label="E-Commerce Application project">
+            <div class="proj-card-inner">
+              <div class="proj-num" aria-hidden="true">03</div>
+              <div class="proj-preview" aria-hidden="true">
+                <div class="proj-visual pv-ecom">
+                  <div class="ecom-header">SHOP<span class="accent">.</span></div>
+                  <div class="ecom-products">
+                    <div class="ecom-prod"></div>
+                    <div class="ecom-prod"></div>
+                    <div class="ecom-prod"></div>
+                  </div>
+                  <div class="ecom-cart">Cart: 3 items &#x2014; Rs. 2,499</div>
+                </div>
+              </div>
+              <div class="proj-info">
+                <h3 class="proj-name">E-COMMERCE APPLICATION</h3>
+                <p class="proj-desc">A full-stack e-commerce application with authentication, product management, cart and order workflows.</p>
+                <div class="proj-tech">
+                  <span>Java</span><span>Spring Boot</span><span>React</span><span>MySQL</span><span>REST API</span>
+                </div>
+              </div>
+              <div class="proj-arrow" aria-hidden="true">&#x2197;</div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- DEVELOPMENT PROCESS ------------------------------------- -->
+    <section class="section process" aria-labelledby="process-heading">
+      <div class="container">
+        <div class="section-label reveal-up">05 / HOW I WORK</div>
+        <h2 id="process-heading" class="section-title reveal-up">My Development<br>Process<span class="accent">.</span></h2>
+
+        <div class="process-grid">
+          <div class="process-step reveal-up delay-1">
+            <div class="process-num" aria-hidden="true">01</div>
+            <div class="process-icon" aria-hidden="true">&#x25CE;</div>
+            <h3 class="process-title">DISCOVER</h3>
+            <p class="process-desc">Understand the problem, requirements and users to lay a solid foundation.</p>
+          </div>
+          <div class="process-step reveal-up delay-2">
+            <div class="process-num" aria-hidden="true">02</div>
+            <div class="process-icon" aria-hidden="true">&#x25C8;</div>
+            <h3 class="process-title">DESIGN</h3>
+            <p class="process-desc">Plan architecture, components and workflows before writing a single line.</p>
+          </div>
+          <div class="process-step reveal-up delay-3">
+            <div class="process-num" aria-hidden="true">03</div>
+            <div class="process-icon" aria-hidden="true">&#x25C9;</div>
+            <h3 class="process-title">DEVELOP</h3>
+            <p class="process-desc">Build scalable frontend, backend and APIs with clean, maintainable code.</p>
+          </div>
+          <div class="process-step reveal-up delay-4">
+            <div class="process-num" aria-hidden="true">04</div>
+            <div class="process-icon" aria-hidden="true">&#x25C6;</div>
+            <h3 class="process-title">DELIVER</h3>
+            <p class="process-desc">Test, debug, optimize and deploy with attention to performance and quality.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TERMINAL SECTION ---------------------------------------- -->
+    <section class="section terminal-section" aria-labelledby="term-heading">
+      <div class="container">
+        <h2 id="term-heading" class="sr-only">About me terminal</h2>
+        <div class="terminal-wrap reveal-up">
+          <div class="term-bar" aria-hidden="true">
+            <span class="win-dot red"></span>
+            <span class="win-dot yellow"></span>
+            <span class="win-dot green"></span>
+            <span class="term-title">harsh@developer:~$</span>
+          </div>
+          <div class="term-body" id="termBody" aria-live="polite" aria-label="Terminal output displaying developer profile">
+            <!-- Lines injected by JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GITHUB / CODE STATS ------------------------------------- -->
+    <section class="section code-stats" aria-labelledby="stats-heading">
+      <div class="container">
+        <div class="section-label reveal-up">06 / CODE</div>
+        <h2 id="stats-heading" class="section-title reveal-up">Always learning.<br>Always building<span class="accent">.</span></h2>
+
+        <div class="code-stats-grid">
+          <div class="code-stat-card reveal-up delay-1">
+            <div class="csc-icon" aria-hidden="true">&lt;/&gt;</div>
+            <div class="csc-value"><span class="counter" data-target="25">0</span>+</div>
+            <div class="csc-label">GitHub Repositories</div>
+          </div>
+          <div class="code-stat-card reveal-up delay-2">
+            <div class="csc-icon" aria-hidden="true">&#x27F3;</div>
+            <div class="csc-value"><span class="counter" data-target="150">0</span>+</div>
+            <div class="csc-label">Commits</div>
+          </div>
+          <div class="code-stat-card reveal-up delay-3">
+            <div class="csc-icon" aria-hidden="true">&#x25C8;</div>
+            <div class="csc-value"><span class="counter" data-target="10">0</span>+</div>
+            <div class="csc-label">Projects</div>
+          </div>
+        </div>
+
+        <div class="code-stats-cta reveal-up delay-3">
+          <a href="#" class="btn-outline magnetic" id="githubBtn" aria-label="View GitHub profile" target="_blank" rel="noopener noreferrer">VIEW GITHUB <span aria-hidden="true">&#x2192;</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT ------------------------------------------------- -->
+    <section id="contact" class="section contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-label reveal-up">07 / CONTACT</div>
+        <h2 id="contact-heading" class="section-title reveal-up contact-big">LET'S BUILD<br>SOMETHING<br>GREAT<span class="accent">.</span></h2>
+
+        <p class="contact-desc reveal-up delay-1">
+          I'm currently open to software development opportunities, interesting projects and conversations around technology.
+        </p>
+
+        <div class="contact-links reveal-up delay-2">
+          <a href="#" class="btn-primary magnetic" id="emailBtn" aria-label="Send me an email">EMAIL ME <span aria-hidden="true">&#x2197;</span></a>
+          <a href="#" class="btn-outline magnetic" id="linkedinBtn" aria-label="LinkedIn profile" target="_blank" rel="noopener noreferrer">LINKEDIN <span aria-hidden="true">&#x2197;</span></a>
+          <a href="#" class="btn-outline magnetic" id="contactGithubBtn" aria-label="GitHub profile" target="_blank" rel="noopener noreferrer">GITHUB <span aria-hidden="true">&#x2197;</span></a>
+        </div>
+
+        <div class="contact-divider reveal-up delay-2" aria-hidden="true"></div>
+
+        <form class="contact-form reveal-up delay-3" id="contactForm" novalidate aria-label="Contact form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="contactName">NAME</label>
+              <input type="text" id="contactName" name="name" placeholder="Your name" autocomplete="name" required aria-required="true" />
+              <span class="field-error" id="nameError" role="alert" aria-live="polite"></span>
+            </div>
+            <div class="form-group">
+              <label for="contactEmail">EMAIL</label>
+              <input type="email" id="contactEmail" name="email" placeholder="your@email.com" autocomplete="email" required aria-required="true" />
+              <span class="field-error" id="emailError" role="alert" aria-live="polite"></span>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="contactMessage">MESSAGE</label>
+            <textarea id="contactMessage" name="message" rows="5" placeholder="Tell me about your project..." required aria-required="true"></textarea>
+            <span class="field-error" id="msgError" role="alert" aria-live="polite"></span>
+          </div>
+          <button type="submit" class="btn-primary magnetic form-submit">
+            <span class="btn-text">SEND MESSAGE <span aria-hidden="true">&#x2192;</span></span>
+            <span class="btn-success" aria-hidden="true">MESSAGE SENT &#x2713;</span>
+          </button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================ -->
+  <!-- FOOTER                                                       -->
+  <!-- ============================================================ -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-left">HARSH YADAV <span class="accent">&#169;</span> 2026</div>
+      <div class="footer-center">FULL STACK WEB DEVELOPER</div>
+      <div class="footer-right">
+        <a href="#" id="footerGithub" aria-label="GitHub" target="_blank" rel="noopener noreferrer">GITHUB</a>
+        <a href="#" id="footerLinkedin" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">LINKEDIN</a>
+        <a href="#" id="footerEmail" aria-label="Email">EMAIL</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      BUILT WITH HTML <span class="accent">&#x2022;</span> CSS <span class="accent">&#x2022;</span> JAVASCRIPT
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
